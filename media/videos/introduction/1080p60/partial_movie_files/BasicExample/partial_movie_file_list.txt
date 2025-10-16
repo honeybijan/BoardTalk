@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/3977891868_323337773_223132457.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_749804465_876714709.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_996454590_1158127868.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_2052468607_2433848097.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_162968007_4159057869.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_2389968685_1177121351.mp4'
+file 'file:/Users/bijanmazaheri/Slides/Introduction/media/videos/introduction/1080p60/partial_movie_files/BasicExample/2852726489_2149745980_4290617306.mp4'
